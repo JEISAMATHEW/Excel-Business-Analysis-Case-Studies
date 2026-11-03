@@ -122,6 +122,16 @@ Excel-Business-Analysis-Case-Studies/
 └── Forecast_Chart_Output.png
 ```
 
+## 🖼️ Screenshots
+
+**Future Trend**
+
+![Forecast Chart](Forecast_Chart_Output.png)
+
+**Gantt Chart**
+
+![Gnatt Chart](Gantt_Chart_Output.png)
+
 ## 🎯 Business Value
 
 This project demonstrates how Excel supports real business decisions by helping analysts:
@@ -148,8 +158,3 @@ This project demonstrates how Excel supports real business decisions by helping 
 * Written case study report
 * Video walkthrough of the analysis
 * GitHub repository documentation
-
-## 🔗 Connect
-
-**Jeisa Mathew**
-[LinkedIn](https://www.linkedin.com/in/jeisamathew/) • [GitHub](https://github.com/JEISAMATHEW)
