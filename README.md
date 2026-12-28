@@ -117,7 +117,6 @@ Excel-Business-Analysis-Case-Studies/
 ├── EXCEL ASSIGNMENT – Case Studies.xlsx
 ├── README.md
 ├── Excel_Business_Analysis_Practical_Case_Studies.docx
-├── Case_Study_Demo.mp4
 ├── Gantt_Chart_Output.png
 └── Forecast_Chart_Output.png
 ```
